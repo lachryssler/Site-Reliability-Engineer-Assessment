@@ -51,17 +51,4 @@ This repository presents an AWS-based Site Reliability Engineering assessment fo
 - External providers expose health endpoints.
 
 ## Business-Critical User Journey
-Customer
-   |
-CloudFront
-   |
-API Gateway
-   |
-EKS Services
-   |
-MSK
-   |
-Aurora
-   |
-External Provider A
-External Provider B
+Customer --> CloudFront --> API Gateway --> EKS Services --> MSK --> Aurora --> External Provider A | External Provider B
