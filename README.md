@@ -50,6 +50,18 @@ This repository presents an AWS-based Site Reliability Engineering assessment fo
 - Cross-region replication available.
 - External providers expose health endpoints.
 
-## AI Disclosure
-
-This assessment was drafted with the assistance of Microsoft Copilot and reviewed by the candidate.
+## Business-Critical User Journey
+Customer
+   |
+CloudFront
+   |
+API Gateway
+   |
+EKS Services
+   |
+MSK
+   |
+Aurora
+   |
+External Provider A
+External Provider B
