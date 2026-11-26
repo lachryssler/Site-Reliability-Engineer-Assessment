@@ -52,3 +52,7 @@ This repository presents an AWS-based Site Reliability Engineering assessment fo
 
 ## Business-Critical User Journey
 Customer --> CloudFront --> API Gateway --> EKS Services --> MSK --> Aurora --> External Provider A | External Provider B
+
+## AWS Tier-1 Digital Service Reliability Architecture
+<img width="2200" height="1400" alt="image" src="https://github.com/user-attachments/assets/0db6c43f-a389-4783-b88c-50cc9964817d" />
+
